@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <body>
+
+    <div id="domain-content-root"></div>
+
+    <script>
+      window.skilljarUserStudentGroups = [
+        { name: "BANKING_DOMAIN" }
+      ];
+
+      console.log(window.skilljarUserStudentGroups);
+
+      window.skilljarUserSignupFields = {
+        demoAccountName: { value: "user~pass" }
+      };
+    </script>
+
+    <script
+      src="http://localhost:3000/domain-loader.v1.js"
+      data-root-id="domain-content-root"
+    ></script>
+
+  </body>
+</html>
