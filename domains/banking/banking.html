@@ -1,0 +1,208 @@
+<!-- domains/banking/banking.html -->
+
+<div id="challenge-content">
+    <h3>Overvieww</h3>
+  
+    <p>
+        Now that your account is set up and you've gained access to the PostBank Enterprises workspace, it's time to dive into your first project headfirst. 
+        A fellow developer on the team, Poe Stmanaut, is eager to work with you! They've tasked you with a vital mission: to discover, set up, and manually test some crucial APIs from our newest vendor, PostBank API Solutions. 
+        As an experienced developer, you understand the importance of this task. 
+        Your first step? Checking the Postman API Network to discover the PostBank API Solutions’ team profile. 
+        To ensure you’ve familiarized yourself with the API, you read through the documentation and interact with some of the APIs available to you.
+
+    </p>
+  
+    <p id="credentials"></p>
+  
+    <p><strong><span style="font-size: 14pt;">Ready to get started?</span></strong></p>
+    <p>Before you can begin collaborating with Poe, you’ll need to complete the following tasks.</p>
+  
+    <article class="content-wrapper">
+      <!-- Step 1 -->
+      <section>
+        <button class="collapsible">1. Configure an internal workspace</button>
+        <div class="content">
+          <ul>
+            <li>
+              Create a new <em><strong>Internal (visible only to you and invited members of your team)</strong></em>
+              workspace called <em><strong>Vendor<span class="seqNum">XX</span> - PostBank API Solutions</strong></em>
+            </li>
+            <li>
+              Set the workspace theme and accent colors to blue and apply your custom theme.
+              Blue-themed workspaces will help us easily identify active development.
+            </li>
+            <li>
+              Using the search bar in Postman, find the <em><strong>Retail Bank Solutions</strong></em> team on the
+              Postman Public API Network. From the <em><strong>Retail Bank Solutions</strong></em> workspace, fork the
+              <em><strong>Accounts API v2.0.1 - Preview</strong></em> collection into your own workspace.
+              When prompted, give your fork the label name <strong>reference_docs</strong>
+            </li>
+            <li>
+              Create a new environment called <em><strong>Postbank Prod Environment</strong></em>.
+              The environment must contain one <em><strong>sensitive</strong></em> variable called
+              <em><strong>apiKey</strong></em> with the value <em><strong>01234-abcde-56789-ghijk</strong></em>.
+              Do not share this value. (Don't forget to activate your new environment!)
+            </li>
+          </ul>
+  
+          <div>
+            <img
+              src="https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2Fe1hmsqoy6d5y0gnu6uglpbxys%2Fpublic%2F1757358568%2FScreenshot+2025-09-08+at+10.42.17%E2%80%AFAM.1757358568134.png"
+              alt=""
+              width="1275"
+              height="521"
+            />
+          </div>
+        </div>
+      </section>
+  
+      <!-- Step 2 -->
+      <section>
+        <button class="collapsible">2. Send your first successful request</button>
+        <div class="content">
+          <ul>
+            <li>
+              Read through the entirety of the documentation for the <strong>Retrieve a single customer</strong> request.
+              Using the information you gained from the documentation, update the <strong>accountId</strong> value and
+              send the request.
+              <em>[Hint: Take a look at the <strong>Value</strong> field in the <strong>Path Variables</strong> section of
+              the screenshot in step 4 for an extra clue if you get stuck!]</em>
+            </li>
+          </ul>
+  
+          <button class="collapsible collapsible-tooltip"> 🤔 Having trouble sending your request? Expand for some help!</button>
+          <div class="content content-tooltip">
+            <p>
+              The value you send should be <strong>the email address that you used to register for this workshop</strong>
+              and not the UUID that is provided.
+            </p>
+          </div>
+        </div>
+      </section>
+    </article>
+  
+    <!-- Step 3 -->
+    <section>
+      <button class="collapsible">3. Collaborate with Poe to add additional resources to the workspace</button>
+      <div class="content">
+        <ul>
+          <li>
+            Invite <em><strong>Poe Stmanaut</strong></em>, a developer on the team, as an <em><strong>Editor</strong></em>
+            to your workspace to collaborate. If you see multiple Poe options in the invite dropdown, invite the first one
+            in the list. <strong><em>Tag Poe in a comment</em></strong> and ask him to help you set up the
+            <em><strong>Product catalog API - RC2</strong></em> collection.
+          </li>
+          <li>
+            Get your workspace ID:
+            <a
+              href="https://support.postman.com/hc/en-us/articles/5063785095319-How-to-find-the-ID-of-an-element-in-Postman"
+              target="_blank"
+              rel="noopener"
+            >How to find the ID of an element in Postman</a>.
+            <em>[Hint: Remember, you can ask Postbot for help if you get stuck!]</em>
+          </li>
+        </ul>
+  
+        <div id="simulation">
+          <p>
+            Enter your Postman Workspace ID:
+            <input
+              id="v11.4.0/101/discover-element-id-input"
+              style="width: 30%;"
+              type="text"
+              placeholder="ex: 405e0480-49cf-463b-8052-6c0d05a8e8f3"
+            />
+          </p>
+  
+          <button id="v11.4.0/101/discover">Run simulation</button>
+  
+          <div id="v11.4.0/101/discover-message-banner" class="challenge-banner hide">
+            Something went wrong. Please notify your instructor.
+          </div>
+        </div>
+  
+        <ul>
+          <li>
+            You're ready to make your project visible to your teammates! Navigate to your workspace settings and change your
+            workspace access to Everyone in PostBank Enterprises. Reset the workspace theme and accent colors to default.
+            Default themed workspaces use the team theme since they are for the entire team to consume.
+          </li>
+        </ul>
+      </div>
+    </section>
+  
+    <p>&nbsp;</p>
+  
+    <div id="testing-content">
+      <hr />
+  
+      <img
+        src="https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2Fc3jrngphf22ys6kxwfiw0g9kk%2Fpublic%2F1658779319%2FChecklist_Form.1658779319337.png"
+        alt=""
+        width="117"
+        height="95"
+      />
+  
+      <h3>Test your solution to complete the challenge!</h3>
+  
+      <input id="challenge-id-input" type="hidden" value="v11.4.0/101/DISCOVER" />
+      <input id="postman-version-input" type="hidden" value="11" />
+  
+      <p>
+        Note: Read the Learning Center article about
+        <a
+          href="https://support.postman.com/hc/en-us/articles/5063785095319-How-to-find-the-ID-of-an-element-in-Postman"
+          target="_blank"
+          rel="noopener"
+        >How to find the ID of an element in Postman</a>.
+      </p>
+  
+      <p>
+        Enter your Postman Workspace ID:
+        <input
+          id="postman-element-id-input"
+          style="width: 30%;"
+          type="text"
+          placeholder="ex: 405e0480-49cf-463b-8052-6c0d05a8e8f3"
+        />
+      </p>
+  
+      <button id="challenge-test-button">Test your solution</button>
+  
+      <div id="challenge-error-results" class="hide">
+        <div class="challenge-banner">
+          🚨 Oops! It looks like your solution failed one or more tests. Please address the following failures, save your
+          changes, then try again!
+        </div>
+  
+        <table id="pm-errors-table" class="challenge-error-table">
+          <tbody>
+            <tr>
+              <th>&nbsp;</th>
+              <th>Test</th>
+              <th>Failure reason</th>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+  
+      <div id="challenge-success-banner" class="hide">
+        <img
+          class="no-border"
+          style="display: block; margin: 1rem auto; max-width: 200px;"
+          src="https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2Fc3jrngphf22ys6kxwfiw0g9kk%2Fpublic%2F1658536118%2Fconfetti.1658536118226.gif"
+          alt=" Confetti"
+        />
+  
+        <div class="challenge-banner">
+          Congratulations! Your solution passed all the tests in this challenge! 🚀 <br />
+          <a href="143837">Claim your badge now!</a>
+        </div>
+      </div>
+  
+      <div id="challenge-generic-error-banner" class="challenge-banner hide">
+        Something went wrong. Please contact us at <a href="mailto:academy@postman.com">academy@postman.com</a>
+      </div>
+    </div>
+  </div>
+  
